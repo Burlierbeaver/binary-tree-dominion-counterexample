@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A Counterexample to a Leaf-Deletion Bound for Minimum Dominating Sets of Complete Binary Trees"
+type: software
+authors:
+  - family-names: Laclair
+    given-names: Jack
+    affiliation: "University of Oklahoma"
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: "https://github.com/Burlierbeaver/binary-tree-dominion-counterexample"
+license: MIT
+keywords:
+  - domination
+  - minimum dominating set
+  - number of minimum dominating sets
+  - complete binary tree
+  - counterexample
+abstract: >-
+  Paper and verification code showing that Theorem 11 of Allagan, Gray, Sawyer
+  and Morgan (arXiv:2601.03485v1), a leaf-deletion bound for the number of
+  minimum dominating sets of complete binary trees, is false for every height
+  h >= 2 except h = 3, and fails by an unbounded factor.
+references:
+  - type: article
+    title: "Four dominion growth regimes in trees: forcing, Fibonacci enumeration, periodicity, and stability"
+    authors:
+      - family-names: Allagan
+        given-names: Julian
+      - family-names: Gray
+        given-names: Erin
+      - family-names: Sawyer
+        given-names: Jennifer
+      - family-names: Morgan
+        given-names: Gabrielle
+    year: 2026
+    url: "https://arxiv.org/abs/2601.03485"
+    identifiers:
+      - type: doi
+        value: 10.48550/arXiv.2601.03485
