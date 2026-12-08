@@ -1,0 +1,17 @@
+T_2 (vertices 0..6, children of i are 2i+1,2i+2): gamma=2, minimum dominating sets=[(1, 2)]
+T_2 - {3,4}: gamma=2, minimum dominating sets=[(0, 2), (1, 2)]
+brute force h=4: gamma(T_4)=9, zeta(T_4)=1; gamma(T_4-{15,16})=9, zeta=3
+poly h=2: gamma(T_h)=2 zeta(T_h)=1 | one sibling pair: gamma=2 zeta=2 | bound 2^0*zeta(T_h)=1 | VIOLATED
+poly h=3: gamma(T_h)=5 zeta(T_h)=3 | one sibling pair: gamma=4 zeta=1 | bound 2^0*zeta(T_h)=3 | holds
+poly h=4: gamma(T_h)=9 zeta(T_h)=1 | one sibling pair: gamma=9 zeta=3 | bound 2^0*zeta(T_h)=1 | VIOLATED
+poly h=5: gamma(T_h)=18 zeta(T_h)=1 | one sibling pair: gamma=18 zeta=3 | bound 2^0*zeta(T_h)=1 | VIOLATED
+poly h=6: gamma(T_h)=37 zeta(T_h)=3 | one sibling pair: gamma=37 zeta=11 | bound 2^0*zeta(T_h)=3 | VIOLATED
+poly h=7: gamma(T_h)=73 zeta(T_h)=1 | one sibling pair: gamma=73 zeta=3 | bound 2^0*zeta(T_h)=1 | VIOLATED
+poly h=8: gamma(T_h)=146 zeta(T_h)=1 | one sibling pair: gamma=146 zeta=3 | bound 2^0*zeta(T_h)=1 | VIOLATED
+poly h=9: gamma(T_h)=293 zeta(T_h)=3 | one sibling pair: gamma=293 zeta=9 | bound 2^0*zeta(T_h)=3 | VIOLATED
+poly h=10: gamma(T_h)=585 zeta(T_h)=1 | one sibling pair: gamma=585 zeta=3 | bound 2^0*zeta(T_h)=1 | VIOLATED
+poly h=9, 1 sibling pair(s) in distinct height-9 subtrees: gamma=293 (T_h: 293), zeta=9 = 3 x zeta(T_h)
+poly h=10, 1 sibling pair(s) in distinct height-9 subtrees: gamma=585 (T_h: 585), zeta=3 = 3 x zeta(T_h)
+poly h=10, 2 sibling pair(s) in distinct height-9 subtrees: gamma=585 (T_h: 585), zeta=9 = 9 x zeta(T_h)
+pi-step h=2: over all X != L_h and all gamma-sets D of T_h-X, pi(D) fails to dominate T_h in 10 of 41 pairs
+pi-step h=3: over all X != L_h and all gamma-sets D of T_h-X, pi(D) fails to dominate T_h in 802 of 2477 pairs

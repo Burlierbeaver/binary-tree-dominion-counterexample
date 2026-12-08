@@ -1,0 +1,109 @@
+
+==============================================================================
+0. Other closed formulas of the paper (Theorems 3, 6, 8), checked for n <= 30
+==============================================================================
+207 instances checked (Theorem 3: 1 <= n <= 30, 1 <= r <= 4; Theorems 6, 8: 2 <= n <= 30), 0 disagreements (Fibonacci convention F_1 = F_2 = 1)
+
+==============================================================================
+1. Values for T_h and the claim of Theorem 10 (gamma, zeta)
+==============================================================================
+h= 1 gamma=     1 zeta=1  Theorem 10: (1,1)  agrees
+h= 2 gamma=     2 zeta=1  Theorem 10: (2,1)  agrees
+h= 3 gamma=     5 zeta=3  Theorem 10: (5,3)  agrees
+h= 4 gamma=     9 zeta=1  Theorem 10: (9,1)  agrees
+h= 5 gamma=    18 zeta=1  Theorem 10: (18,1)  agrees
+h= 6 gamma=    37 zeta=3  Theorem 10: (37,3)  agrees
+h= 7 gamma=    73 zeta=1  Theorem 10: (73,1)  agrees
+h= 8 gamma=   146 zeta=1  Theorem 10: (146,1)  agrees
+h= 9 gamma=   293 zeta=3  Theorem 10: (293,3)  agrees
+h=10 gamma=   585 zeta=1  Theorem 10: (585,1)  agrees
+h=11 gamma=  1170 zeta=1  Theorem 10: (1170,1)  agrees
+h=12 gamma=  2341 zeta=3  Theorem 10: (2341,3)  agrees
+h=13 gamma=  4681 zeta=1  Theorem 10: (4681,1)  agrees
+h=14 gamma=  9362 zeta=1  Theorem 10: (9362,1)  agrees
+h=15 gamma= 18725 zeta=3  Theorem 10: (18725,3)  agrees
+h=16 gamma= 37449 zeta=1  Theorem 10: (37449,1)  agrees
+Theorem 10 (h >= 1 as stated): 16 of 16 heights agree
+
+==============================================================================
+2. Exhaustive check of Theorem 11 over ALL subsets X of L_h, h = 2, 3, 4
+==============================================================================
+h=2: 16 subsets X, 6 violate zeta(T_h-X) <= 2^m1(X) zeta(T_h); worst ratio 2.0 at ([3, 4], 2, 2, 0, 1)
+h=2: max over X (X != L_h) of zeta(T_h-X)/zeta(T_h) = 4/1 = 4.0, attained e.g. at X=[4, 5, 6]
+h=3: 256 subsets X, 0 violate zeta(T_h-X) <= 2^m1(X) zeta(T_h); worst ratio 0 at None
+h=3: max over X (X != L_h) of zeta(T_h-X)/zeta(T_h) = 40/3 = 13.333333333333334, attained e.g. at X=[8, 10, 12, 14]
+h=4: 65536 subsets X, 58975 violate zeta(T_h-X) <= 2^m1(X) zeta(T_h); worst ratio 40.0 at ([15, 16, 19, 20, 23, 24, 27, 28], 9, 40, 0, 1)
+h=4: max over X (X != L_h) of zeta(T_h-X)/zeta(T_h) = 640/1 = 640.0, attained e.g. at X=[16, 17, 18, 20, 21, 22, 24, 25, 26, 28, 29, 30]
+
+==============================================================================
+3. One deleted sibling pair (m1(X)=0, so Theorem 11 claims zeta(T_h-X) <= zeta(T_h))
+==============================================================================
+h= 2 gamma(T_h)=     2 zeta(T_h)=1 | gamma(T_h-X)=     2 zeta(T_h-X)=  2 | VIOLATES Theorem 11
+h= 3 gamma(T_h)=     5 zeta(T_h)=3 | gamma(T_h-X)=     4 zeta(T_h-X)=  1 | consistent
+h= 4 gamma(T_h)=     9 zeta(T_h)=1 | gamma(T_h-X)=     9 zeta(T_h-X)=  3 | VIOLATES Theorem 11
+h= 5 gamma(T_h)=    18 zeta(T_h)=1 | gamma(T_h-X)=    18 zeta(T_h-X)=  3 | VIOLATES Theorem 11
+h= 6 gamma(T_h)=    37 zeta(T_h)=3 | gamma(T_h-X)=    37 zeta(T_h-X)= 11 | VIOLATES Theorem 11
+h= 7 gamma(T_h)=    73 zeta(T_h)=1 | gamma(T_h-X)=    73 zeta(T_h-X)=  3 | VIOLATES Theorem 11
+h= 8 gamma(T_h)=   146 zeta(T_h)=1 | gamma(T_h-X)=   146 zeta(T_h-X)=  3 | VIOLATES Theorem 11
+h= 9 gamma(T_h)=   293 zeta(T_h)=3 | gamma(T_h-X)=   293 zeta(T_h-X)=  9 | VIOLATES Theorem 11
+h=10 gamma(T_h)=   585 zeta(T_h)=1 | gamma(T_h-X)=   585 zeta(T_h-X)=  3 | VIOLATES Theorem 11
+h=11 gamma(T_h)=  1170 zeta(T_h)=1 | gamma(T_h-X)=  1170 zeta(T_h-X)=  3 | VIOLATES Theorem 11
+h=12 gamma(T_h)=  2341 zeta(T_h)=3 | gamma(T_h-X)=  2341 zeta(T_h-X)=  9 | VIOLATES Theorem 11
+h=13 gamma(T_h)=  4681 zeta(T_h)=1 | gamma(T_h-X)=  4681 zeta(T_h-X)=  3 | VIOLATES Theorem 11
+h=14 gamma(T_h)=  9362 zeta(T_h)=1 | gamma(T_h-X)=  9362 zeta(T_h-X)=  3 | VIOLATES Theorem 11
+h=15 gamma(T_h)= 18725 zeta(T_h)=3 | gamma(T_h-X)= 18725 zeta(T_h-X)=  9 | VIOLATES Theorem 11
+h=16 gamma(T_h)= 37449 zeta(T_h)=1 | gamma(T_h-X)= 37449 zeta(T_h-X)=  3 | VIOLATES Theorem 11
+
+==============================================================================
+4. Base cases of the two scaling lemmas (DP triples of rooted subtrees)
+==============================================================================
+m= 1 T_m=((1, 1), (2, 1), (inf, 0))  D_m=3*T_m: False  E_m=2*T_m: False
+m= 2 T_m=((3, 1), (2, 1), (4, 1))  D_m=3*T_m: False  E_m=2*T_m: False
+m= 3 T_m=((5, 1), (5, 2), (4, 1))  D_m=3*T_m: False  E_m=2*T_m: True
+m= 4 T_m=((9, 1), (10, 5), (10, 4))  D_m=3*T_m: False  E_m=2*T_m: True
+m= 5 T_m=((19, 1), (18, 1), (20, 25))  D_m=3*T_m: False  E_m=2*T_m: True
+m= 6 T_m=((37, 1), (37, 2), (36, 1))  D_m=3*T_m: False  E_m=2*T_m: True
+m= 7 T_m=((73, 1), (74, 5), (74, 4))  D_m=3*T_m: False  E_m=2*T_m: True
+m= 8 T_m=((147, 1), (146, 1), (148, 25))  D_m=3*T_m: False  E_m=2*T_m: True
+m= 9 T_m=((293, 1), (293, 2), (292, 1))  D_m=3*T_m: True  E_m=2*T_m: True
+m=10 T_m=((585, 1), (586, 5), (586, 4))  D_m=3*T_m: True  E_m=2*T_m: True
+m=11 T_m=((1171, 1), (1170, 1), (1172, 25))  D_m=3*T_m: True  E_m=2*T_m: True
+m=12 T_m=((2341, 1), (2341, 2), (2340, 1))  D_m=3*T_m: True  E_m=2*T_m: True
+m=13 T_m=((4681, 1), (4682, 5), (4682, 4))  D_m=3*T_m: True  E_m=2*T_m: True
+m=14 T_m=((9363, 1), (9362, 1), (9364, 25))  D_m=3*T_m: True  E_m=2*T_m: True
+m=15 T_m=((18725, 1), (18725, 2), (18724, 1))  D_m=3*T_m: True  E_m=2*T_m: True
+m=16 T_m=((37449, 1), (37450, 5), (37450, 4))  D_m=3*T_m: True  E_m=2*T_m: True
+D_m = 3*T_m holds for all computed m >= 9; E_m = 2*T_m holds for all computed m >= 3
+
+==============================================================================
+5. k sibling pairs in k distinct subtrees rooted at level h-9 (m1(X)=0)
+==============================================================================
+h=9 k=1: m1(X)=0 gamma 293->293  zeta 3->9  ratio=3 (3^k=3)
+h=10 k=1: m1(X)=0 gamma 585->585  zeta 1->3  ratio=3 (3^k=3)
+h=10 k=2: m1(X)=0 gamma 585->585  zeta 1->9  ratio=9 (3^k=9)
+h=11 k=1: m1(X)=0 gamma 1170->1170  zeta 1->3  ratio=3 (3^k=3)
+h=11 k=2: m1(X)=0 gamma 1170->1170  zeta 1->9  ratio=9 (3^k=9)
+h=11 k=4: m1(X)=0 gamma 1170->1170  zeta 1->81  ratio=81 (3^k=81)
+h=12 k=1: m1(X)=0 gamma 2341->2341  zeta 3->9  ratio=3 (3^k=3)
+h=12 k=2: m1(X)=0 gamma 2341->2341  zeta 3->27  ratio=9 (3^k=9)
+h=12 k=4: m1(X)=0 gamma 2341->2341  zeta 3->243  ratio=81 (3^k=81)
+h=12 k=8: m1(X)=0 gamma 2341->2341  zeta 3->19683  ratio=6561 (3^k=6561)
+
+==============================================================================
+6. Corollary 12 (single leaf) for h = 2..16
+==============================================================================
+h= 2 gamma(T_h-l)=2 (=gamma(T_h): True)  zeta(T_h-l)=2 (=2 zeta(T_h): True)
+h= 3 gamma(T_h-l)=5 (=gamma(T_h): True)  zeta(T_h-l)=6 (=2 zeta(T_h): True)
+h= 4 gamma(T_h-l)=9 (=gamma(T_h): True)  zeta(T_h-l)=2 (=2 zeta(T_h): True)
+h= 5 gamma(T_h-l)=18 (=gamma(T_h): True)  zeta(T_h-l)=2 (=2 zeta(T_h): True)
+h= 6 gamma(T_h-l)=37 (=gamma(T_h): True)  zeta(T_h-l)=6 (=2 zeta(T_h): True)
+h= 7 gamma(T_h-l)=73 (=gamma(T_h): True)  zeta(T_h-l)=2 (=2 zeta(T_h): True)
+h= 8 gamma(T_h-l)=146 (=gamma(T_h): True)  zeta(T_h-l)=2 (=2 zeta(T_h): True)
+h= 9 gamma(T_h-l)=293 (=gamma(T_h): True)  zeta(T_h-l)=6 (=2 zeta(T_h): True)
+h=10 gamma(T_h-l)=585 (=gamma(T_h): True)  zeta(T_h-l)=2 (=2 zeta(T_h): True)
+h=11 gamma(T_h-l)=1170 (=gamma(T_h): True)  zeta(T_h-l)=2 (=2 zeta(T_h): True)
+h=12 gamma(T_h-l)=2341 (=gamma(T_h): True)  zeta(T_h-l)=6 (=2 zeta(T_h): True)
+h=13 gamma(T_h-l)=4681 (=gamma(T_h): True)  zeta(T_h-l)=2 (=2 zeta(T_h): True)
+h=14 gamma(T_h-l)=9362 (=gamma(T_h): True)  zeta(T_h-l)=2 (=2 zeta(T_h): True)
+h=15 gamma(T_h-l)=18725 (=gamma(T_h): True)  zeta(T_h-l)=6 (=2 zeta(T_h): True)
+h=16 gamma(T_h-l)=37449 (=gamma(T_h): True)  zeta(T_h-l)=2 (=2 zeta(T_h): True)
